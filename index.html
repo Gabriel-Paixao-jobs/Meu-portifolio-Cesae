@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en" class="">
+
+<head>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meu portfólio</title>
+
+  <link href="./css/bootstrap.css" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+    rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+  <script src="./JS/script.js" defer></script>
+</head>
+
+<body>
+  <nav class="navbar bg-primary">
+    <div class="container-fluid justify-content-start">
+
+      <button id="imgBtn" class="btn btn-success me-4">
+        <i class="bi bi-image me-2"></i> Change Image
+      </button>
+      <button id="hobbyBtn" class="btn btn-success me-4">
+        <i class="bi bi-plus-circle me-2"></i> Add Hobby
+      </button>
+      <button id="resetBtn" class="btn btn-success me-4">
+        <i class="bi bi-arrow-repeat me-2"></i> Reset
+      </button>
+    </div>
+  </nav>
+  <div id="switch">
+    <button></button>
+    <span></span>
+  </div>
+
+  <div class="app container-xl">
+    <div class="row g-4">
+      <div class="col-6">
+        <main class="card pd-3 text-center">
+          <h1 class="mt-3">Personalizar Portfólio</h1>
+          <form id="update">
+            <fieldset>
+              <div>
+                <label for="name">Nome:</label>
+                <input id="name" class="form-control d-inline-block w-50" type="text" name="nome"
+                  placeholder="Digite seu nome">
+              </div>
+              <div>
+                <label for="presentation">Frase de apresentação:</label>
+                <textarea name="frase" class="form-control d-inline-block w-50 " rows="4"></textarea>
+              </div>
+              <div>
+                <label for="color" class="form-label">Cor favorita:</label>
+                <input type="color" id="color" class="form-control-md m-auto " name="cor" value="#ff0000">
+                <button type="button" id="mybackground" class="btn btn-success btn-sm m-auto mb-3"><i
+                    class="bi bi-palette me-2"></i> Mudar tema</button>
+              </div>
+              <div>
+                <label for="photo">Foto (URL):</label>
+                <input type="url" id="photo" name="foto" class="form-control d-inline-block w-50 mb-3"
+                  placeholder="coloque aqui URL da sua foto">
+              </div>
+              <button type="submit" class="btn btn-success w-50 mx-auto mb-3">
+                <i class="bi bi-arrow-clockwise me-2"></i> Atualizar Portfólio
+              </button>
+            </fieldset>
+          </form>
+          <p id="counter">Perfil atualizado 0 vezes</p>
+        </main>
+
+        <aside class="card text-center mt-3 p-3">
+          <button id="animeBtn" class="btn btn-success me-4">
+            🎌 Anime Aleatório
+          </button>
+          <div id="animeApi"></div>
+        </aside>
+      </div>
+
+      <div class="col-6">
+        <aside class="card pd-3 text-center">
+
+          <h1 id="myName" class="mt-3">Meu portfólio</h1>
+          <div id="myDescription">
+            <h2>Apresentação</h2>
+            <p>
+              "A minha jornada na tecnologia começou há 4 anos, motivada pela curiosidade sobre a evolução constante do
+              mercado e pela procura de uma carreira que unisse flexibilidade com boas oportunidades. <br>
+
+
+
+              Desde então, o meu maior projeto tem sido o desenvolvimento pessoal. Estudar em casa exige uma disciplina
+              constante para sair da zona de conforto e vencer a procrastinação, um desafio que enfrento diariamente com
+              organização e foco. Sou uma pessoa naturalmente curiosa e encontro satisfação em ajudar os outros,
+              acreditando que o código é uma ferramenta para servir as pessoas. <br>
+
+
+              Embora me considere alguém em constante organização, foco-me nos detalhes que fazem a diferença no
+              resultado final. O meu grande objetivo agora é ingressar no mercado tecnológico, conquistar a minha
+              primeira vaga e demonstrar que a minha resiliência e vontade de aprender são o meu maior combustível."
+            </p>
+          </div>
+          <div>
+            <img id="banner" class="rounded-circle mx-auto d-block mb-3" src="./assets/images/tanjiro.jpg" alt="">
+          </div>
+
+          <ul id="myList" class="list-unstyled text-center">
+            <li>SQL</li>
+            <li>Programação WEB</li>
+            <li>Desenvolvimento de Software</li>
+
+          </ul>
+        </aside>
+      </div>
+      
+      <footer>
+        Construido com todo <i class="bi bi-suit-heart-fill"></i> por Gabriel Dev
+      </footer>
+
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    </div>
+  </div>
+</body>
+
+</html>
