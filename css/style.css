@@ -1,0 +1,138 @@
+
+:root {
+
+  --bg-color: #0f0e0ede;
+  --stroke-color: rgba(255, 255, 255, 0.50);
+  --surface-color: rgba(255, 255, 255, 0.05);
+  --surface-color-hover: rgba(0, 0, 0, 0.02);
+  --highlight-color: rgba(255, 255, 255, 0.2);
+  --switch-bg-url: url(../assets/moon-stars.svg);
+  --footer-text-color: white;
+}
+
+.light {
+  --text-color: black;
+  --bg-color: #FAFAFA;
+  --stroke-color: rgba(0, 0, 0, 0.50);
+  --surface-color: rgba(0, 0, 0, 0.05);
+  --surface-color-hover: rgba(0, 0, 0, 0.02);
+  --highlight-color: rgba(0, 0, 0, 0.1);
+  --switch-bg-url: url(../assets/sun.svg);
+  --footer-text-color: black;
+
+  button {
+    background-color: #494d51;
+  }
+}
+
+body {
+  background-color: var(--bg-color);
+  height: 100vh;
+}
+
+
+body * {
+  font-family: "Inter", sans-serif;
+  color: var(--text-color);
+}
+
+input {
+  color: black;
+}
+
+.app {
+  width: 100%;
+  margin: 56px auto 0px;
+  padding: 0 24px;
+  align-items: center;
+  justify-content: center;
+}
+
+#switch {
+  position: relative;
+  width: 64px;
+  margin: 4rem auto;
+
+
+}
+
+#switch button {
+  width: 32px;
+  height: 32px;
+  background: white var(--switch-bg-url) no-repeat center;
+  border: 0;
+  border-radius: 50%;
+
+  position: absolute;
+  top: 50%;
+  left: 0;
+  z-index: 1;
+  transform: translateY(-50%);
+
+  animation: slide-back 0.4s;
+}
+
+.light #switch button {
+  animation: slide-in 0.4s forwards;
+}
+
+#switch button:hover {
+  outline: 8px solid var(--highlight-color);
+}
+
+#switch span {
+  display: block;
+  width: 64px;
+  height: 24px;
+  background: var(--surface-color);
+  border: 1px solid var(--stroke-color);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  border-radius: 9999px;
+}
+
+form button {
+  margin-top: 2rem;
+}
+
+form div {
+  margin-top: 2rem;
+
+  label {
+    display: block;
+  }
+}
+
+#banner {
+  width: 250px;
+  height: 250px;
+  
+}
+
+footer {
+  text-align: center;
+  color: var(--footer-text-color);
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+}
+
+@keyframes slide-in {
+  from {
+    left: 0;
+  }
+
+  to {
+    left: 50%;
+  }
+
+}
+
+@keyframes slide-back {
+  from {
+    left: 50%;
+  }
+
+  to {
+    left: 0;
+  }
+}
